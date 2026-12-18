@@ -1,0 +1,10 @@
+{
+  "domain": "rer_group",
+  "name": "RER Group (RETIM, REBU, RER)",
+  "documentation": "https://github.com/v1n3ri/RER_Group_REBU_RETIM",
+  "dependencies": [],
+  "codeowners": ["@v1n3ri"],
+  "config_flow": true,
+  "iot_class": "cloud_polling",
+  "version": "1.0.1"
+}
